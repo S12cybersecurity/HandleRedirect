@@ -1,0 +1,6 @@
+﻿  DumpNTDS.cpp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 466 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  DumpNTDS.vcxproj -> C:\Users\s12de\Documents\Github\byovds\FromRW_BYOVDto\DumpNTDS\x64\Release\DumpNTDS.exe

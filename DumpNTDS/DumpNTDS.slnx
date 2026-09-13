@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DumpNTDS/DumpNTDS.vcxproj" Id="42155353-b9ab-4205-a799-79e7df5a5305" />
+</Solution>

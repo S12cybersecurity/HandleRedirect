@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SAMDatabaseDump/SAMDatabaseDump.vcxproj" Id="d1ff53d0-d9e6-4c47-bba0-b3d5d1b972f6" />
+</Solution>
